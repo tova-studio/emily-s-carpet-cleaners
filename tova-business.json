@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-02T21:37:17.460Z",
+  "slug": "emilyscarpetcleaners",
+  "name": "Emily's Carpet Cleaners",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Cleaning services",
+    "niche": "cleaning services",
+    "group": "Other services"
+  },
+  "contact": {
+    "phone": "+6433591159",
+    "email": "emilyb018@gmail.com",
+    "address": "6 Westmorland Pl, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/292104934281416"
+  },
+  "about": {
+    "overview": "Emily's Carpet Cleaners is focused on providing high-quality service and customer satisfaction - we will do everything we can to meet your expectations. With a variety of offerings to choose from, we're sure you'll be happy working with us. Look around our website and if you have any comments or questions, please feel free to contact us.",
+    "tagline": "Emily's Carpet Cleaners",
+    "services": [
+      "Emily's Carpet Cleaners",
+      "Prompt. Trusted. Affordable.",
+      "General Cleaning",
+      "Carpet Cleaning",
+      "Commercial Services",
+      "This website uses cookies."
+    ]
+  },
+  "before": {
+    "url": "http://www.emilyscarpetcleaners.co.nz/",
+    "domain": "emilyscarpetcleaners.co.nz",
+    "finalUrl": "https://emilyscarpetcleaners.co.nz/",
+    "title": "Emily's Carpet Cleaners",
+    "pages": 4,
+    "score": 52,
+    "assessedAt": "2026-12-02T09:27:41.198Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2023, 3 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "7 of 7 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/emily-s-carpet-cleaners/",
+    "repoUrl": "https://github.com/tova-studio/emily-s-carpet-cleaners",
+    "generator": "claude",
+    "accent": "#2d578c",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-02T21:37:17.460Z"
+  }
+}
